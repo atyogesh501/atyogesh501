@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Yogesh! 👋
 
-<!--
-**atyogesh501/atyogesh501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MSc Information Systems with Computing Student @ DBS | Ex-Amazon Senior Analyst
 
-Here are some ideas to get you started:
+I am an enterprise systems and data professional transitioning my multinational experience into the Irish tech ecosystem. With over 2.5 years of experience at Amazon scaling operational analytics, managing risk data, and troubleshooting enterprise software infrastructures, I bridge the gap between technical software architectures and actionable business intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Tech Stack & Tools
+
+- **Languages:** SQL, Python, Java, C, HTML/CSS/JavaScript
+- **Data Analytics & BI:** Power BI, Tableau, Advanced Excel, Data Modeling
+- **Frameworks & Enterprise Systems:** .NET Framework, Systems Design, Cloud Infrastructure
+- **Core Domains:** Data Engineering Pipelines, Risk & Security Analysis, Business Intelligence
+
+---
+
+### 🎓 Current Focus & Education
+- 📚 **MSc in Information Systems with Computing** at Dublin Business School (Expected 2027)
+- 📊 Elevating cloud-based data workflows, data warehousing architectures, and predictive analytics.
+- 🇮🇪 **Actively seeking graduate, associate, or mid-level opportunities in Ireland** across Data Analytics, IT Support Engineering, and Systems Analysis.
+
+---
+
+### 📈 Featured Repositories & Academic Projects
+* Below, you'll find my implementation blueprints for relational databases, automated data pipelines, and system analysis projects.
+
+📥 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/atyogesh501/) | 📧 [Email](mailto:your-email@example.com)
